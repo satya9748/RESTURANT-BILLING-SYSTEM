@@ -1,0 +1,30 @@
+<web-app>
+
+  <servlet>
+    <servlet-name>AddToCartServlet</servlet-name>
+    <servlet-class>servlet.AddToCartServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddToCartServlet</servlet-name>
+    <url-pattern>/AddToCartServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>CheckoutServlet</servlet-name>
+    <servlet-class>servlet.CheckoutServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CheckoutServlet</servlet-name>
+    <url-pattern>/CheckoutServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>GenerateBillServlet</servlet-name>
+    <servlet-class>servlet.GenerateBillServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>GenerateBillServlet</servlet-name>
+    <url-pattern>/GenerateBillServlet</url-pattern>
+  </servlet-mapping>
+
+</web-app>

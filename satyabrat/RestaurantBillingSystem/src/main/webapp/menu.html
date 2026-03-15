@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+</head>
+<body>
+
+<h2>Our Menu</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Add</th>
+    </tr>
+
+    <tr>
+        <td>Burger</td>
+        <td>120</td>
+        <td>
+            <form action="AddToCartServlet" method="post">
+                <input type="hidden" name="name" value="Burger">
+                <input type="hidden" name="price" value="120">
+                <button type="submit">Add</button>
+            </form>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Pizza</td>
+        <td>250</td>
+        <td>
+            <form action="AddToCartServlet" method="post">
+                <input type="hidden" name="name" value="Pizza">
+                <input type="hidden" name="price" value="250">
+                <button type="submit">Add</button>
+            </form>
+        </td>
+    </tr>
+
+</table>
+
+<br>
+<a href="cart.jsp">View Cart</a>
+
+</body>
+</html>
